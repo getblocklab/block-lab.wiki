@@ -2,7 +2,7 @@ These functions are for use in your block templates.
 
 ### block_field()
 
-```
+```PHP
 block_field( $name, $echo = true );
 ```
 
@@ -17,7 +17,7 @@ Outputs the value of a specific field.
 
 Output the value of a field as text.
 
-```HTML+PHP
+```PHP
 <p><?php block_field( 'testimonial' ); ?></p>
 ```
 
