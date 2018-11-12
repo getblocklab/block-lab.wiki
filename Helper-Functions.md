@@ -2,7 +2,7 @@ These functions are for use in your block templates.
 
 ### block_field()
 
-```PHP
+```
 block_field( $name, $echo = true );
 ```
 
