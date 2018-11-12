@@ -17,4 +17,4 @@ Add a new field by pressing the Add Field button.
 - Give your field a Label, which will be displayed next to the input field when adding the block.
 - The field Name should auto-populate, but can be customised. This will be used by the block template.
 - Choose the control Type for the field. This is the type of input presented to the user when adding the block.
-- Depending on the Type, additional options will be available. Refer to the [Field Types](#field-types) section below for more details.
+- Depending on the Type, additional options will be available. Refer to the [Field Types](https://github.com/getblocklab/block-lab/wiki/Field-Types) section below for more details.
