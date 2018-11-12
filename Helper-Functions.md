@@ -17,7 +17,7 @@ Outputs the value of a specific field.
 
 Output the value of a field as text.
 
-```html+php
+```PHP+HTML
 <p><?php block_field( 'testimonial' ); ?></p>
 ```
 
