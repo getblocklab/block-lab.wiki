@@ -17,7 +17,7 @@ The API will return a string.
 <h3><?php block_field( 'subtitle' ); ?></h3>
 ```
 
-
+***
 
 ### Textarea
 
@@ -41,7 +41,7 @@ The API will return a string.
 </div>
 ```
 
-
+***
 
 ### Select
 
@@ -77,7 +77,7 @@ Without multiple values:
 <p>Size: <?php block_field( 'tshirt-size' ); ?></p>
 ```
 
-
+***
 
 ### Toggle
 
@@ -103,7 +103,7 @@ if ( block_value( 'full-width' ) ) {
 ?>
 ```
 
-
+***
 
 ### Range
 
@@ -131,7 +131,7 @@ The API will return an integer.
 </div>
 ```
 
-
+***
 
 ### Checkbox
 
@@ -154,7 +154,7 @@ if ( block_value( 'show-avatar' ) ) {
 ?>
 ```
 
-
+***
 
 ### Radio
 
