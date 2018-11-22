@@ -8,6 +8,8 @@ block_field( $name, $echo = true );
 
 Outputs the value of a specific field.
 
+*Note:* If the supplied `$name` doesn't exist, `block_field()` will return `null`.
+
 #### Parameters
 
 - `$name` _(string)_ _(Required)_ The field name
@@ -91,6 +93,8 @@ block_field_config( $name );
 ```
 
 Helper function for returning the field's settings.
+
+*Note:* If the supplied `$name` doesn't exist, `block_field_config()` will return `null`.
 
 #### Parameters
 
