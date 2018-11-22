@@ -58,3 +58,53 @@ Return the value of a field.
 ```PHP
 $author_name = block_value( 'author' );
 ```
+
+***
+
+### block_config()
+
+```PHP
+block_config();
+```
+
+Helper function for returning the block's settings.
+
+#### Usage
+
+Outputs the block's icon.
+
+```PHP
+$block = block_config();
+$icon  = $block['icon'];
+$icons = block_lab_get_icons();
+
+if ( isset( $icons[ $icon ] ) ) {
+	echo $icons[ $icon ];
+}
+```
+***
+
+### block_field_config()
+
+```PHP
+block_field_config( $name );
+```
+
+Helper function for returning the field's settings.
+
+#### Parameters
+
+- `$name` _(string)_ _(Required)_ The field name
+
+#### Usage
+
+List all available options from a Select field.
+
+```PHP
+$select = block_field_config( 'select' );
+if ( isset( $select['options'] ) ) {
+	foreach( $select['options'] as $option ) {
+		echo '<li>' . $option['label'] . '</li>';
+	}
+}
+```
