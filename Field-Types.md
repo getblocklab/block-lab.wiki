@@ -1,3 +1,7 @@
+## Fields
+- [Text](#text) 
+
+<a name="text" />
 ### Text
 
 The Text field creates a simple text input option for the block.
