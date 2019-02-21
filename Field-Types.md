@@ -84,24 +84,112 @@ The API will return a string.
 
 ***
 
-### Select
+### Number
 
-The Select field creates a list-based menu input option for the block.
+The Number field creates a  text input that only accepts numbers.
 
 #### Settings
 
 - **Help Text**: Instructions to describe the field.
-- **Choices**: The available items in the list.
-    - Enter each choice on a new line.
-    - To specify the value and label separately, use this format: `foo : Foo`.
 - **Default Value**: The default value for this field when adding the block.
-- **Allow multiple choices**: Whether multiple items from the list can be checked.
+- **Placeholder Text**: The helper text which appears when the input is empty.
 
 #### Template Usage
 
-If Allow multiple choices is checked, then the API will return an array. Otherwise, the API will return a string.
+The API will return an integer, and echo a string.
 
-With multiple values:
+```HTML+PHP
+<p>Age: <?php block_field( 'age' ); ?></p>
+```
+
+```HTML+PHP
+Again…
+<?php
+for( $i = 1; $i <= block_value( 'loop' ) $i++ ) {
+    echo ' and again…';
+}
+?>
+```
+
+***
+
+### Color
+
+The Color field creates a color picker.
+
+#### Settings
+
+- **Help Text**: Instructions to describe the field.
+- **Default Value**: The default value for this field when adding the block.
+
+#### Template Usage
+
+The API will return a string. It could be either a hex value (`#FF00FF`) or an rgba value (`rgba(255, 0, 255, 0.5)`).
+
+```HTML+PHP
+<div style="background:<?php block_field( 'background_color' ); ?>"></div>
+```
+
+***
+
+### Image
+
+The Image field creates a text field expecting an image URL, and includes buttons to Upload an Image or choose on from the Media Library.
+
+#### Settings
+
+- **Help Text**: Instructions to describe the field.
+- **Default Value**: The default value for this field when adding the block.
+
+#### Template Usage
+
+The API will return a string containing the image URL.
+
+```HTML+PHP
+<img src="<?php block_field( 'feature_image' ); ?>" />
+```
+
+***
+
+### Select
+
+The Select field creates a dropdown menu input option for the block.
+
+#### Settings
+
+- **Help Text**: Instructions to describe the field.
+- **Choices**: The available items in the dropdown menu.
+    - Enter each choice on a new line.
+    - To specify the value and label separately, use this format: `foo : Foo`.
+- **Default Value**: The default value for this field when adding the block.
+
+#### Template Usage
+
+The API will return a string.
+
+```HTML+PHP
+<p>Size: <?php block_field( 'tshirt-size' ); ?></p>
+```
+
+***
+
+### Multi-Select
+
+The Multi-Select field creates a list input option for the block, in which multiple options can be chosen.
+
+#### Settings
+
+- **Help Text**: Instructions to describe the field.
+- **Choices**: The available items in the dropdown menu.
+    - Enter each choice on a new line.
+    - To specify the value and label separately, use this format: `foo : Foo`.
+- **Default Value**: The default value for this field when adding the block.
+    - Enter each default value on a new line.
+    - Use only the value (not the label) of the choice you would like selected.
+
+#### Template Usage
+
+The API will return an array, and echo a comma separated string.
 
 ```HTML+PHP
 <h2>Featuring:</h2>
@@ -110,12 +198,6 @@ With multiple values:
 	<li><?php echo $value; ?></li>
 	<?php endforeach; ?>
 </ul>
-```
-
-Without multiple values:
-
-```HTML+PHP
-<p>Size: <?php block_field( 'tshirt-size' ); ?></p>
 ```
 
 ***
@@ -153,14 +235,14 @@ The Range field creates a number slider input option for the block, suitable for
 #### Settings
 
 - **Help Text**: Instructions to describe the field.
-- **Minimum value**: The minimum value that can be selected within the range.
-- **Maximum value**: The maximum value that can be selected within the range.
-- **Step size**: The smallest change possible while moving the slider.
+- **Minimum Value**: The minimum value that can be selected within the range.
+- **Maximum Value**: The maximum value that can be selected within the range.
+- **Step Size**: The smallest change possible while moving the slider.
 - **Default Value**: The default value for this field when adding the block.
 
 #### Template Usage
 
-The API will return an integer.
+The API will return an integer, and echo a string.
 
 ```HTML+PHP
 <div class="columns">
