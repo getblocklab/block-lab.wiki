@@ -4,10 +4,10 @@ The Text field creates a simple text input option for the block.
 
 #### Settings
 
-- **Field instructions**: Help text to describe the field.
-- **Default value**: The default value for this field when adding the block.
-- **Placeholder**: The helper text which appears when the input is empty.
-- **Character limit**: The maximum number of characters allowed to be entered.
+- **Help Text**: Instructions to describe the field.
+- **Default Value**: The default value for this field when adding the block.
+- **Placeholder Text**: The helper text which appears when the input is empty.
+- **Character Limit**: The maximum number of characters allowed to be entered.
 
 #### Template Usage
 
@@ -25,10 +25,11 @@ The Textarea field creates a multi-line text input option for the block, suitabl
 
 #### Settings
 
-- **Field instructions**: Help text to describe the field.
-- **Default value**: The default value for this field when adding the block.
-- **Placeholder**: The helper text which appears when the input is empty.
-- **Character limit**: The maximum number of characters allowed to be entered.
+- **Help Text**: Instructions to describe the field.
+- **Default Value**: The default value for this field when adding the block.
+- **Placeholder Text**: The helper text which appears when the input is empty.
+- **Character Limit**: The maximum number of characters allowed to be entered.
+- **Number of Rows**: The height of the textarea when displayed in the editor.
 
 #### Template Usage
 
@@ -49,11 +50,11 @@ The Select field creates a list-based menu input option for the block.
 
 #### Settings
 
-- **Field instructions**: Help text to describe the field.
+- **Help Text**: Instructions to describe the field.
 - **Choices**: The available items in the list.
     - Enter each choice on a new line.
     - To specify the value and label separately, use this format: `foo : Foo`.
-- **Default value**: The default value for this field when adding the block.
+- **Default Value**: The default value for this field when adding the block.
 - **Allow multiple choices**: Whether multiple items from the list can be checked.
 
 #### Template Usage
@@ -85,8 +86,8 @@ The Toggle field creates an on / off toggle switch input option for the block.
 
 #### Settings
 
-- **Field instructions**: Help text to describe the field.
-- **Default value**: The default value for this field when adding the block.
+- **Help Text**: Instructions to describe the field.
+- **Default Value**: The default value for this field when adding the block.
 
 #### Template Usage
 
@@ -111,11 +112,11 @@ The Range field creates a number slider input option for the block, suitable for
 
 #### Settings
 
-- **Field instructions**: Help text to describe the field.
+- **Help Text**: Instructions to describe the field.
 - **Minimum value**: The minimum value that can be selected within the range.
 - **Maximum value**: The maximum value that can be selected within the range.
 - **Step size**: The smallest change possible while moving the slider.
-- **Default value**: The default value for this field when adding the block
+- **Default Value**: The default value for this field when adding the block.
 
 #### Template Usage
 
@@ -139,8 +140,8 @@ The Checkbox field creates a single checkbox input option for the block.
 
 #### Settings
 
-- **Field instructions**: Help text to describe the field.
-- **Default value**: The default value for this field when adding the block.
+- **Help Text**: Instructions to describe the field.
+- **Default Value**: The default value for this field when adding the block.
 
 #### Template Usage
 
@@ -162,11 +163,11 @@ The Radio field creates a multi-choice input option for the block. Multiple item
 
 #### Settings
 
-- **Field instructions**: Help text to describe the field.
+- **Help Text**: Instructions to describe the field.
 - **Choices**: The available items in the list.
     - Enter each choice on a new line.
     - To specify the value and label separately, use this format: `foo : Foo`.
-- **Default value**: The default value for this field when adding the block.
+- **Default Value**: The default value for this field when adding the block.
 
 #### Template Usage
 
