@@ -4,10 +4,10 @@ Start by giving your block a name, in the **Enter block name here** field at the
 
 Next, we need to define some settings for your Block in the **Block Properties** section.
 
-- Your block's **slug** will be auto-filled based on the name you chose. The **slug** will be important later, when creating a block template.
-- Choose an **icon** to make it easier to find your block in the WordPress editor's block selector.
-- Choose a **category** for your block, from one of WordPress' default block categories.
-- Give your block some keywords, used when searching for blocks in the block selector.
+- Your block's **Slug** will be auto-filled based on the name you chose. The **slug** will be important later, when creating a block template.
+- Choose an **Icon** to make it easier to find your block in the WordPress editor's block selector.
+- Choose a **Category** for your block, from one of WordPress' default block categories.
+- Give your block some **Keywords**, used when searching for blocks in the block selector.
 
 The next section lets you define the options that will be presented to users when adding your block to their post. These options are known as **Fields**.
 
