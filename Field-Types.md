@@ -1,7 +1,20 @@
 ## Fields
-- [Text](#text) 
+- [Text](#text)
+- [Textarea](#textarea)
+- [URL](#url)
+- [Email](#email)
+- [Number](#number)
+- [Color](#color)
+- [Image](#image)
+- [Select](#select)
+- [Multi-Select](#multi-select)
+- [Toggle](#toggle)
+- [Range](#range)
+- [Checkbox](#checkbox)
+- [Radio](#radio)
 
-<a name="text" /> ### Text
+### Text
+<a name="text" />
 
 The Text field creates a simple text input option for the block.
 
@@ -23,6 +36,7 @@ The API will return a string.
 ***
 
 ### Textarea
+<a name="textarea" />
 
 The Textarea field creates a multi-line text input option for the block, suitable for paragraphs.
 
@@ -48,6 +62,7 @@ The API will return a string.
 ***
 
 ### URL
+<a name="url" />
 
 The URL field creates a simple text input that only accepts valid URLs.
 
@@ -68,6 +83,7 @@ The API will return a string.
 ***
 
 ### Email
+<a name="email" />
 
 The Email field creates a simple text input that only accepts valid email addresses.
 
@@ -88,6 +104,7 @@ The API will return a string.
 ***
 
 ### Number
+<a name="number" />
 
 The Number field creates a  text input that only accepts numbers.
 
@@ -117,6 +134,7 @@ for( $i = 1; $i <= block_value( 'loop' ) $i++ ) {
 ***
 
 ### Color
+<a name="color" />
 
 The Color field creates a color picker.
 
@@ -136,6 +154,7 @@ The API will return a string. It could be either a hex value (`#FF00FF`) or an r
 ***
 
 ### Image
+<a name="image" />
 
 The Image field creates a text field expecting an image URL, and includes buttons to Upload an Image or choose on from the Media Library.
 
@@ -155,6 +174,7 @@ The API will return a string containing the image URL.
 ***
 
 ### Select
+<a name="select" />
 
 The Select field creates a dropdown menu input option for the block.
 
@@ -177,6 +197,7 @@ The API will return a string.
 ***
 
 ### Multi-Select
+<a name="multi-select" />
 
 The Multi-Select field creates a list input option for the block, in which multiple options can be chosen.
 
@@ -206,6 +227,7 @@ The API will return an array, and echo a comma separated string.
 ***
 
 ### Toggle
+<a name="toggle" />
 
 The Toggle field creates an on / off toggle switch input option for the block.
 
@@ -232,6 +254,7 @@ if ( block_value( 'full-width' ) ) {
 ***
 
 ### Range
+<a name="range" />
 
 The Range field creates a number slider input option for the block, suitable for integers.
 
@@ -260,6 +283,7 @@ The API will return an integer, and echo a string.
 ***
 
 ### Checkbox
+<a name="checkbox" />
 
 The Checkbox field creates a single checkbox input option for the block.
 
@@ -283,6 +307,7 @@ if ( block_value( 'show-avatar' ) ) {
 ***
 
 ### Radio
+<a name="radio" />
 
 The Radio field creates a multi-choice input option for the block. Multiple items can not be selected.
 
