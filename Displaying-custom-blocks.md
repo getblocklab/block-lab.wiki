@@ -16,7 +16,7 @@ A Block Template for a testimonial.
 
 Template: `my-custom-theme/blocks/testimonial.php`
 
-```PHP
+```HTML+PHP
 <img src="<?php block_field( 'profile-picture' ); ?>" alt="<?php block_field( 'author-name' ); ?>" />
 <h3><?php block_field( 'author-name' ); ?></h3>
 <p><?php block_field( 'testimonial' ); ?></p>
