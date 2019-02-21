@@ -44,6 +44,46 @@ The API will return a string.
 
 ***
 
+### URL
+
+The URL field creates a simple text input that only accepts valid URLs.
+
+#### Settings
+
+- **Help Text**: Instructions to describe the field.
+- **Default Value**: The default value for this field when adding the block.
+- **Placeholder Text**: The helper text which appears when the input is empty.
+
+#### Template Usage
+
+The API will return a string.
+
+```HTML+PHP
+<a href="<?php block_field( 'link' ); ?>" />
+```
+
+***
+
+### Email
+
+The Email field creates a simple text input that only accepts valid email addresses.
+
+#### Settings
+
+- **Help Text**: Instructions to describe the field.
+- **Default Value**: The default value for this field when adding the block.
+- **Placeholder Text**: The helper text which appears when the input is empty.
+
+#### Template Usage
+
+The API will return a string.
+
+```HTML+PHP
+<a href="mailto:<?php block_field( 'email_address' ); ?>" />
+```
+
+***
+
 ### Select
 
 The Select field creates a list-based menu input option for the block.
