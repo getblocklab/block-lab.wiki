@@ -2,13 +2,13 @@ In order for blocks to properly display, you'll need to create an associated HTM
 
 ### The Basics
 
-The Block Template needs to be stored inside a `blocks` directory in your theme, using the slug of your block in the filename. The slug of your block can be seen in the Slug section of the Block editor. The correct format to use is: `block-{block name}.php`.
+The Block Template needs to be stored inside a `blocks` directory in your theme, using the **slug** of your block in the filename. The correct format to use is: `block-{block slug}.php`.
 
-For example, if your block's slug is `testimonial`, Block Lab would look for the the Block Template file in your theme: `blocks/block-testimonial.php`. Block Lab first checks if the template exists in the child theme, and if not, in the parent theme.
+For example, if your block's slug is `testimonial`, Block Lab would look for a Block Template in your theme in this location: `blocks/block-testimonial.php`. Block Lab first checks if the template exists in the child theme, and if not, in the parent theme.
 
 ### Block Previews
 
-Sometimes a block's template markup will be too detailed to be properly previewed in the WordPress editor. In this case, you may create a **Preview Template**. This will be used instead of the Block Template while previewing the block in the WordPress editor. Preview Templates should be saved in your theme, as `block/preview-{block name}.php`.
+Sometimes a block's template markup will be too detailed to be properly previewed in the editor. In this case, you may create a **Preview Template**. This will be used instead of the Block Template while previewing the block in the WordPress editor. Preview Templates should be saved in your theme, as `block/preview-{block name}.php`.
 
 ### Example
 
