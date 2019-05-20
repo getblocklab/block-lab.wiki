@@ -1,1 +1,1 @@
-Welcome to the block-lab wiki!
+Welcome to the Block Lab wiki!
