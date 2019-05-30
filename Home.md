@@ -1,1 +1,1 @@
-Block Lab is a WordPress plugin which allows you to add **extra content blocks** to the new WordPress editor. These extra blocks can allow you to build custom structures of content for use on the posts and pages of your websites.
+Block Lab is a WordPress plugin which allows you to create **custom blocks** in the new Gutenberg WordPress editor. These extra blocks can allow you to build custom structures of content for use on the posts and pages of your websites.
